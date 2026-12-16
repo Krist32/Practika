@@ -1,0 +1,7 @@
+C:\Users\prince\source\repos\PP\PP\bin\Debug\PP.exe.config
+C:\Users\prince\source\repos\PP\PP\bin\Debug\PP.exe
+C:\Users\prince\source\repos\PP\PP\bin\Debug\PP.pdb
+C:\Users\prince\source\repos\PP\PP\obj\Debug\PP.csproj.AssemblyReference.cache
+C:\Users\prince\source\repos\PP\PP\obj\Debug\PP.csproj.CoreCompileInputs.cache
+C:\Users\prince\source\repos\PP\PP\obj\Debug\PP.exe
+C:\Users\prince\source\repos\PP\PP\obj\Debug\PP.pdb
